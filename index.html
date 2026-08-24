@@ -72,12 +72,17 @@
     width: 52px;
     height: 52px;
     border-radius: 12px;
-    background: var(--ink);
+    overflow: hidden;
     display: grid;
     place-items: center;
   }
 
-  .app-glyph svg { width: 26px; height: 26px; }
+  .app-glyph img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    image-rendering: pixelated;
+  }
 
   .app-meta { min-width: 0; }
 
@@ -288,11 +293,7 @@
 
   <div class="app-card">
     <div class="app-glyph">
-      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="12" cy="6.2" r="2.4" fill="#faf9f6"/>
-        <path d="M6.5 20.5 L12 10.5 L17.5 20.5" stroke="#faf9f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M9 15.5 H15" stroke="#faf9f6" stroke-width="2" stroke-linecap="round"/>
-      </svg>
+      <img src="icon.png" alt="MicroFrenzy icon">
     </div>
     <div class="app-meta">
       <p class="app-name">MicroFrenzy</p>
