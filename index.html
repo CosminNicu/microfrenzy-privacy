@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MicroFrenzy Privacy Policy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+  :root {
+    --ground: #faf9f6;
+    --surface: #ffffff;
+    --ink: #181f2c;
+    --ink-soft: #5a6272;
+    --ink-faint: #8891a0;
+    --accent: #2f6fed;
+    --accent-soft: #eef3fe;
+    --line: #e4e3de;
+    --radius: 10px;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --sans: "IBM Plex Sans", -apple-system, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Consolas, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #14171d;
+      --surface: #1a1e26;
+      --ink: #eceef2;
+      --ink-soft: #a3abb8;
+      --ink-faint: #6c7382;
+      --accent: #7ba1f7;
+      --accent-soft: #1f2a40;
+      --line: #2a2e38;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    background: var(--ground);
+  }
+
+  body {
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.65;
+    margin: 0;
+    padding: 56px 24px 96px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .app-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    margin-bottom: 40px;
+  }
+
+  .app-glyph {
+    flex: none;
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background: var(--ink);
+    display: grid;
+    place-items: center;
+  }
+
+  .app-glyph svg { width: 26px; height: 26px; }
+
+  .app-meta { min-width: 0; }
+
+  .app-name {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 19px;
+    letter-spacing: 0.01em;
+    margin: 0 0 2px;
+  }
+
+  .app-sub {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+  }
+
+  h1.doc-title {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(32px, 6vw, 42px);
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+    margin: 0 0 10px;
+  }
+
+  .doc-dek {
+    color: var(--ink-soft);
+    font-size: 16px;
+    max-width: 46ch;
+    margin: 0 0 22px;
+  }
+
+  .doc-stamp {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    color: var(--ink-faint);
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 32px;
+  }
+
+  .doc-stamp b { color: var(--ink-soft); font-weight: 500; }
+
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px 22px 20px;
+    margin-bottom: 44px;
+  }
+
+  nav.toc .toc-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 10px;
+  }
+
+  nav.toc ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    columns: 2;
+    column-gap: 24px;
+  }
+
+  nav.toc li { break-inside: avoid; margin-bottom: 7px; }
+
+  nav.toc a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    font-size: 14.5px;
+    display: flex;
+    gap: 8px;
+  }
+
+  nav.toc a:hover { color: var(--accent); }
+
+  nav.toc .num {
+    font-family: var(--mono);
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+  }
+
+  section.clause {
+    padding: 30px 0;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 24px;
+  }
+
+  section.clause:last-of-type { border-bottom: none; }
+
+  .clause-head {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .clause-num {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 5px;
+    padding: 2px 7px;
+    flex: none;
+  }
+
+  h2 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 22px;
+    letter-spacing: -0.005em;
+    margin: 0;
+  }
+
+  .clause p { margin: 0 0 14px; color: var(--ink); max-width: 65ch; }
+  .clause p:last-child { margin-bottom: 0; }
+  .clause p.soft { color: var(--ink-soft); }
+
+  .clause ul { margin: 0 0 14px; padding-left: 20px; max-width: 62ch; }
+  .clause li { margin-bottom: 8px; }
+  .clause li:last-child { margin-bottom: 0; }
+  .clause li b { font-weight: 600; }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 4px 0 16px;
+    font-size: 14.5px;
+  }
+
+  .data-table th {
+    text-align: left;
+    font-family: var(--mono);
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    padding: 0 12px 8px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .data-table td {
+    padding: 12px 12px 12px 0;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+    color: var(--ink-soft);
+  }
+
+  .data-table tr:last-child td { border-bottom: none; }
+  .data-table td.what { color: var(--ink); font-weight: 500; }
+
+  .no-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    color: var(--ink-soft);
+  }
+
+  .no-badge::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--ink-faint);
+  }
+
+  a.inline-link {
+    color: var(--accent);
+    text-underline-offset: 3px;
+  }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--ink-faint);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  footer a { color: var(--ink-faint); }
+
+  @media (max-width: 560px) {
+    body { padding: 40px 18px 72px; }
+    nav.toc ol { columns: 1; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="app-card">
+    <div class="app-glyph">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="12" cy="6.2" r="2.4" fill="#faf9f6"/>
+        <path d="M6.5 20.5 L12 10.5 L17.5 20.5" stroke="#faf9f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M9 15.5 H15" stroke="#faf9f6" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="app-meta">
+      <p class="app-name">MicroFrenzy</p>
+      <p class="app-sub">com.cosnic.microfrenzy &middot; Android</p>
+    </div>
+  </div>
+
+  <h1 class="doc-title">Privacy Policy</h1>
+  <p class="doc-dek">A plain account of what MicroFrenzy collects, why, and where it goes &mdash; written to match exactly what the app does, not a generic template.</p>
+
+  <div class="doc-stamp">
+    <span><b>Effective</b> 24 August 2026</span>
+    <span><b>Applies to</b> MicroFrenzy for Android</span>
+    <span><b>Contact</b> nicucosmin07@gmail.com</span>
+  </div>
+
+  <nav class="toc" aria-label="Table of contents">
+    <div class="toc-label">On this page</div>
+    <ol>
+      <li><a href="#overview"><span class="num">01</span> Overview</a></li>
+      <li><a href="#data-we-handle"><span class="num">02</span> Data we handle</a></li>
+      <li><a href="#sign-in-and-cloud-save"><span class="num">03</span> Sign-in &amp; cloud save</a></li>
+      <li><a href="#multiplayer"><span class="num">04</span> Multiplayer sessions</a></li>
+      <li><a href="#bug-reports"><span class="num">05</span> Sending feedback</a></li>
+      <li><a href="#what-we-dont-do"><span class="num">06</span> What we don't do</a></li>
+      <li><a href="#children"><span class="num">07</span> Children's privacy</a></li>
+      <li><a href="#your-choices"><span class="num">08</span> Your choices</a></li>
+      <li><a href="#changes"><span class="num">09</span> Changes to this policy</a></li>
+      <li><a href="#contact"><span class="num">10</span> Contact</a></li>
+    </ol>
+  </nav>
+
+  <section class="clause" id="overview">
+    <div class="clause-head"><span class="clause-num">01</span><h2>Overview</h2></div>
+    <p>MicroFrenzy is a mobile party game made by an independent developer. This policy describes what the app touches, in the order you'd actually hit it as a player: starting the app, signing in, playing multiplayer, and sending feedback. There is no advertising and no analytics or tracking SDK anywhere in the app &mdash; the sections below cover the complete list of what does happen.</p>
+  </section>
+
+  <section class="clause" id="data-we-handle">
+    <div class="clause-head"><span class="clause-num">02</span><h2>Data we handle</h2></div>
+    <p>Everything the app touches, and where it lives:</p>
+    <table class="data-table">
+      <tr><th>Data</th><th>Where it's stored</th><th>Why</th></tr>
+      <tr>
+        <td class="what">Game progress<br><span class="soft" style="font-weight:400;">coins, owned themes, settings, best scores</span></td>
+        <td>On your device, and in your Google Play Games cloud save if you sign in</td>
+        <td>So your progress is there next time you open the app, and carries over to a new device</td>
+      </tr>
+      <tr>
+        <td class="what">Google account identity<br><span class="soft" style="font-weight:400;">player ID, display name, avatar</span></td>
+        <td>Held by Google; MicroFrenzy reads it only to attach your cloud save to your account</td>
+        <td>Required by Google Play Games Services to know which save is yours</td>
+      </tr>
+      <tr>
+        <td class="what">Multiplayer session data<br><span class="soft" style="font-weight:400;">room code, seat number, round results</span></td>
+        <td>Held in memory by our relay server for the length of the match, then discarded</td>
+        <td>To coordinate a live match between the players in the same room</td>
+      </tr>
+    </table>
+    <p class="soft">None of this is sold, rented, or shared with advertisers. There's no advertiser to share it with &mdash; the app doesn't carry any ad SDK.</p>
+  </section>
+
+  <section class="clause" id="sign-in-and-cloud-save">
+    <div class="clause-head"><span class="clause-num">03</span><h2>Sign-in &amp; cloud save</h2></div>
+    <p>Signing in with Google Play Games is optional. If you sign in, the app can back your progress up to your Google account and bring it back on a new device. This uses Google's own Saved Games service &mdash; your save data passes through Google's infrastructure, governed by <a class="inline-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>, not a server we run.</p>
+    <p>If you never sign in, none of this happens: your progress stays purely local to your device, and nothing about you leaves it.</p>
+  </section>
+
+  <section class="clause" id="multiplayer">
+    <div class="clause-head"><span class="clause-num">04</span><h2>Multiplayer sessions</h2></div>
+    <p>Playing multiplayer connects your device to a relay server we operate, whose only job is passing lobby state and round results between the players in your room &mdash; it never sees or influences actual gameplay. It doesn't know your name, your email, or your Google identity: only a connection ID and whatever seat you're sitting in for that match.</p>
+    <p>Room data isn't written to a database or kept after the match ends and everyone disconnects. There's nothing to request a copy of or delete, because nothing survives that long.</p>
+  </section>
+
+  <section class="clause" id="bug-reports">
+    <div class="clause-head"><span class="clause-num">05</span><h2>Sending feedback</h2></div>
+    <p>The <b>Report a Bug</b> screen opens your own email app with a draft already filled in &mdash; it does not send anything by itself. You choose whether to actually hit send, from your own mail account, and that message goes through your email provider under their policy, not ours. We only ever see a report if you send one.</p>
+  </section>
+
+  <section class="clause" id="what-we-dont-do">
+    <div class="clause-head"><span class="clause-num">06</span><h2>What we don't do</h2></div>
+    <ul>
+      <li><span class="no-badge">No advertising</span> &mdash; the app carries no ad network SDK.</li>
+      <li><span class="no-badge">No analytics or tracking</span> &mdash; no crash reporting, no behavioural tracking, no third-party analytics library.</li>
+      <li><span class="no-badge">No account required</span> &mdash; the entire game is playable, including matches with other players, without ever signing in.</li>
+      <li><span class="no-badge">No selling data</span> &mdash; there's nothing collected to sell in the first place.</li>
+    </ul>
+  </section>
+
+  <section class="clause" id="children">
+    <div class="clause-head"><span class="clause-num">07</span><h2>Children's privacy</h2></div>
+    <p>MicroFrenzy doesn't knowingly collect personal information from children. Account sign-in is optional and handled entirely by Google's own age-appropriate consent flow for Play Games Services; the app itself asks for no personal details at any point.</p>
+  </section>
+
+  <section class="clause" id="your-choices">
+    <div class="clause-head"><span class="clause-num">08</span><h2>Your choices</h2></div>
+    <p>You can:</p>
+    <ul>
+      <li>Play entirely without signing in, so nothing about you ever leaves your device.</li>
+      <li>Sign out of Google Play Games at any time from your device's Play Games settings, which stops any further cloud sync.</li>
+      <li>Delete your cloud save through Google's own Play Games data controls, independent of us.</li>
+      <li>Uninstall the app to remove all locally stored progress from your device immediately.</li>
+    </ul>
+  </section>
+
+  <section class="clause" id="changes">
+    <div class="clause-head"><span class="clause-num">09</span><h2>Changes to this policy</h2></div>
+    <p>If what the app collects changes, this page changes with it &mdash; the date at the top always reflects the version currently in effect. We won't backdate a change or apply it quietly to a version of the app it didn't ship in.</p>
+  </section>
+
+  <section class="clause" id="contact">
+    <div class="clause-head"><span class="clause-num">10</span><h2>Contact</h2></div>
+    <p>Questions, deletion requests, or anything unclear above &mdash; reach the developer directly at <a class="inline-link" href="mailto:nicucosmin07@gmail.com">nicucosmin07@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    <span>MicroFrenzy &middot; Independent developer</span>
+    <span>Last updated 24 August 2026</span>
+  </footer>
+
+</div>
+</body>
+</html>
